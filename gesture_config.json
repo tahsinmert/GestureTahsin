@@ -1,0 +1,23 @@
+{
+    "mouse_smoothing": 0.1,
+    "mouse_sensitivity": 1.0,
+    "click_threshold": 0.03,
+    "click_cooldown": 0.3,
+    "swipe_threshold": 0.1,
+    "swipe_cooldown": 0.8,
+    "hand_detection_confidence": 0.8,
+    "hand_tracking_confidence": 0.8,
+    "pose_detection_confidence": 0.7,
+    "pose_tracking_confidence": 0.7,
+    "smoothing_buffer": 3,
+    "sound_enabled": false,
+    "auto_pause_enabled": false,
+    "auto_pause_time": 300,
+    "gesture_shortcuts": {
+        "fist": "click",
+        "peace": "right_click",
+        "ok": "double_click",
+        "three": "scroll_mode",
+        "open": "scroll_up"
+    }
+}
